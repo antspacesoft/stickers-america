@@ -3,12 +3,6 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
-         "identifier":"navidad4",
-         "name":"Feliz Navidad (4)",
-         "animated_sticker_pack":false,
-         "stickers":"15"
-      },
-      {
          "animated_sticker_pack":true,
          "identifier":"navidad3",
          "name":"Feliz Navidad (3)",
