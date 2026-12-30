@@ -3,6 +3,24 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "animated_sticker_pack":false,
+         "identifier":"anonuevo1",
+         "name":"Feliz Año Nuevo (1)",
+         "stickers":"7"
+      },
+      {
+         "animated_sticker_pack":false,
+         "identifier":"anonuevo2",
+         "name":"Feliz Año Nuevo (2)",
+         "stickers":"7"
+      },
+      {
+         "animated_sticker_pack":false,
+         "identifier":"anonuevo2022",
+         "name":"Feliz Año Nuevo",
+         "stickers":"11"
+      },
+      {
          "identifier":"vivamexicoas1",
          "name":"Viva México",
          "animated_sticker_pack":true,
@@ -1090,24 +1108,7 @@
          "animated_sticker_pack":false,
          "stickers":"15"
       },
-      {
-         "animated_sticker_pack":false,
-         "identifier":"anonuevo1",
-         "name":"Feliz Año Nuevo (1)",
-         "stickers":"7"
-      },
-      {
-         "animated_sticker_pack":false,
-         "identifier":"anonuevo2",
-         "name":"Feliz Año Nuevo (2)",
-         "stickers":"7"
-      },
-      {
-         "animated_sticker_pack":false,
-         "identifier":"anonuevo2022",
-         "name":"Feliz Año Nuevo",
-         "stickers":"11"
-      },
+
       {
          "animated_sticker_pack":false,
          "identifier":"navidad2",
